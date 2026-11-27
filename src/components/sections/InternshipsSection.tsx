@@ -101,7 +101,7 @@ export const InternshipsSection: React.FC = () => {
               </div>
 
               <div className="mt-5 pt-3 border-t border-slate-200/60 flex items-center justify-between text-xs font-semibold text-slate-500 group-hover:text-[#3B72AF]">
-                <span>Register domain</span>
+                <span>Apply via Call / WhatsApp</span>
                 <ArrowRight className="w-3.5 h-3.5 transition-transform group-hover:translate-x-1" />
               </div>
             </div>

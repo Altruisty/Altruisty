@@ -1,7 +1,6 @@
 'use client';
 
 import React, { useEffect, useState } from 'react';
-import Image from 'next/image';
 
 export const Preloader: React.FC = () => {
   const [loaded, setLoaded] = useState(false);
@@ -29,17 +28,6 @@ export const Preloader: React.FC = () => {
   return (
     <div id="preloader" className={`preloader ${loaded ? 'loaded' : ''}`}>
       <div className="animation-preloader">
-        {/* Official Altruisty Innovation Logo */}
-        <div className="mb-6 relative w-48 sm:w-56 h-12">
-          <Image
-            src="/logo.png"
-            alt="Altruisty Innovation"
-            fill
-            className="object-contain"
-            priority
-          />
-        </div>
-
         {/* Circular Spinner */}
         <div className="spinner"></div>
 

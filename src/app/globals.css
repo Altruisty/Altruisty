@@ -21,14 +21,14 @@
   }
 
   html {
-    scroll-behavior: smooth;
+    overflow-x: clip;
   }
 
   body {
     background-color: #ffffff;
     color: #1E293B;
     font-family: var(--font-poppins);
-    overflow-x: hidden;
+    overflow-x: clip;
   }
 
   h1, h2, h3, h4, .font-teko {
@@ -592,8 +592,8 @@
 /* Template Appearance & Reveal Animations */
 .scroll-reveal {
   opacity: 0;
-  transform: translateY(35px);
-  transition: opacity 0.9s cubic-bezier(0.16, 1, 0.3, 1), transform 0.9s cubic-bezier(0.16, 1, 0.3, 1);
+  transform: translateY(24px);
+  transition: opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1), transform 0.7s cubic-bezier(0.16, 1, 0.3, 1);
   will-change: opacity, transform;
 }
 
@@ -605,39 +605,35 @@
 .scroll-reveal-left,
 .img-custom-anim-left {
   opacity: 0;
-  clip-path: inset(0 100% 0 0);
-  transform: translateX(-35px);
-  transition: opacity 0.8s ease, clip-path 1.2s cubic-bezier(0.645, 0.045, 0.355, 1), transform 1.2s cubic-bezier(0.645, 0.045, 0.355, 1);
-  will-change: opacity, clip-path, transform;
+  transform: translateX(-28px);
+  transition: opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1), transform 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+  will-change: opacity, transform;
 }
 
 .scroll-reveal-left.is-revealed,
 .img-custom-anim-left.is-revealed {
   opacity: 1;
-  clip-path: inset(0 0 0 0);
   transform: translateX(0);
 }
 
 .scroll-reveal-right,
 .img-custom-anim-right {
   opacity: 0;
-  clip-path: inset(0 0 0 100%);
-  transform: translateX(35px);
-  transition: opacity 0.8s ease, clip-path 1.2s cubic-bezier(0.645, 0.045, 0.355, 1), transform 1.2s cubic-bezier(0.645, 0.045, 0.355, 1);
-  will-change: opacity, clip-path, transform;
+  transform: translateX(28px);
+  transition: opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1), transform 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+  will-change: opacity, transform;
 }
 
 .scroll-reveal-right.is-revealed,
 .img-custom-anim-right.is-revealed {
   opacity: 1;
-  clip-path: inset(0 0 0 0);
   transform: translateX(0);
 }
 
 .scroll-reveal-scale {
   opacity: 0;
-  transform: scale(0.93);
-  transition: opacity 0.9s ease, transform 0.9s cubic-bezier(0.16, 1, 0.3, 1);
+  transform: scale(0.95);
+  transition: opacity 0.7s ease, transform 0.7s cubic-bezier(0.16, 1, 0.3, 1);
   will-change: opacity, transform;
 }
 
@@ -649,14 +645,29 @@
 .tp_reveal_anim,
 .title-anim {
   opacity: 0;
-  transform: translateY(30px);
-  transition: opacity 0.9s cubic-bezier(0.16, 1, 0.3, 1), transform 0.9s cubic-bezier(0.16, 1, 0.3, 1);
+  transform: translateY(24px);
+  transition: opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1), transform 0.7s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
 .tp_reveal_anim.is-revealed,
 .title-anim.is-revealed {
   opacity: 1;
   transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .scroll-reveal,
+  .scroll-reveal-left,
+  .scroll-reveal-right,
+  .scroll-reveal-scale,
+  .tp_reveal_anim,
+  .title-anim,
+  .img-custom-anim-left,
+  .img-custom-anim-right {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
 }
 
 /* Stagger delay helpers */

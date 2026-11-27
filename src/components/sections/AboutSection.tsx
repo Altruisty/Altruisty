@@ -21,7 +21,7 @@ export const AboutSection: React.FC = () => {
   return (
     <section
       id="about"
-      className="about-section fix py-24 md:py-32 my-8 md:my-16 mx-3 sm:mx-6 lg:mx-8 rounded-[36px] sm:rounded-[50px] lg:rounded-[60px] bg-cover bg-center overflow-hidden relative shadow-2xl scroll-reveal"
+      className="about-section fix py-24 md:py-32 my-8 md:my-16 mx-3 sm:mx-6 lg:mx-8 rounded-[36px] sm:rounded-[50px] lg:rounded-[60px] bg-cover bg-center overflow-hidden relative shadow-2xl"
       style={{ backgroundImage: "url('/assets/img/about/about-bg-1.jpg')" }}
     >
       {/* Brand Dark Overlay */}

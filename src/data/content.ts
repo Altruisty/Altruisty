@@ -13,6 +13,8 @@ export const COMPANY_INFO = {
   tagline: 'Innovate. Build. Transform.',
   phone: '8667839838',
   phoneDisplay: '+91 86678 39838',
+  whatsappUrl:
+    'https://wa.me/918667839838?text=Hi%2C%20I%20would%20like%20to%20apply%20for%20an%20internship%20at%20Altruisty%20Innovation.',
   email: 'contact@altruistyinnovation.com',
   website: 'https://www.altruistyinnovation.com/',
   copyright: '© 2026 Altruisty Innovation. All rights reserved.',
@@ -277,13 +279,10 @@ export const INTERNSHIPS_CONTENT = {
 export const REGISTRATION_CONTENT = {
   header: 'Ready to Start Your Journey?',
   subheading:
-    'Complete the registration form below and select your preferred domain. Our team can follow up with information about available opportunities and application requirements.',
-  title: 'Internship Registration Form',
-  subtitle: 'Register your interest in an internship at Altruisty Innovation.',
-  yearOptions: ['1st Year', '2nd Year', '3rd Year', '4th Year', 'Graduate / Other'],
+    'Reach out directly via phone call or WhatsApp to apply for an internship, explore available domains, and get started with our coordination team.',
+  title: 'Apply for Internship',
+  subtitle: 'Connect with our team via Call or WhatsApp for internship enquiries.',
   modeOptions: ['Online', 'In-person', 'Hybrid'],
-  consentText:
-    'I agree to the processing of my submitted information for the purpose of responding to my internship enquiry, in accordance with the Privacy Policy.',
 };
 
 export const CONTACT_CTA_CONTENT = {
